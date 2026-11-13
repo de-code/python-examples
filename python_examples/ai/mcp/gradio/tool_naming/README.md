@@ -7,8 +7,8 @@ examples do not show because they use the same name for both.
 
 ## Run
 
-```console
-$ uv run -m python_examples.ai.mcp.gradio.tool_naming.server
+```bash
+uv run -m python_examples.ai.mcp.gradio.tool_naming.server
 ```
 
 The Gradio App will be available under: `http://127.0.0.1:7860`

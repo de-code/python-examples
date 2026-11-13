@@ -4,8 +4,8 @@ In this example we are exploring different input types and their effect on the g
 
 ## Run
 
-```console
-$ uv run -m python_examples.ai.mcp.gradio.input_types.server
+```bash
+uv run -m python_examples.ai.mcp.gradio.input_types.server
 ```
 
 The Gradio App will be available under: `http://127.0.0.1:7860`

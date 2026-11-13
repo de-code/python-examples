@@ -12,8 +12,8 @@ app = gr.mount_gradio_app(app, demo, path="/", mcp_server=True)
 
 ## Run
 
-```console
-$ uv run fastapi dev python_examples/ai/mcp/gradio/mcp_only/server.py
+```bash
+uv run fastapi dev python_examples/ai/mcp/gradio/mcp_only/server.py
 ```
 
 The MCP server will be available in the `Streamable HTTP` transport mode:

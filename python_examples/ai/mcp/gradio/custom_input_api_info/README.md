@@ -4,8 +4,8 @@ In this example we looking into overriding the `api_info`, used to generated MCP
 
 ## Run
 
-```console
-$ uv run -m python_examples.ai.mcp.gradio.custom_input_api_info.server
+```bash
+uv run -m python_examples.ai.mcp.gradio.custom_input_api_info.server
 ```
 
 The Gradio App will be available under: `http://127.0.0.1:7860`
