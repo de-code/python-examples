@@ -14,9 +14,6 @@ app = gr.mount_gradio_app(app, demo, path="/", mcp_server=True)
 
 ```console
 $ uv run fastapi dev python_examples/ai/mcp/gradio/mcp_only/server.py
-      INFO   Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
-      ...
-      INFO   Application startup complete.
 ```
 
 The MCP server will be available in the `Streamable HTTP` transport mode:
