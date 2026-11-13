@@ -15,4 +15,6 @@ async def add_numbers(a: int, b: int) -> int:
 
 app = FastAPI(title="MCP Server API", version="0.0.1")
 mcp = FastApiMCP(rest_app)
-mcp.mount(app, mount_path="/sse", transport="sse")
+# mount_http() serves Streamable HTTP.
+# mount_sse() serves the deprecated SSE transport instead.
+mcp.mount_http(app)

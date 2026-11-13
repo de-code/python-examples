@@ -29,4 +29,6 @@ mcp = FastApiMCP(
     describe_all_responses=True,
     describe_full_response_schema=True
 )
-mcp.mount(mount_path="/sse", transport="sse")
+# mount_http() serves Streamable HTTP.
+# mount_sse() serves the deprecated SSE transport instead.
+mcp.mount_http()

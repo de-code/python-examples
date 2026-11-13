@@ -11,8 +11,6 @@ INFO   Waiting for application startup.
 INFO   Application startup complete.
 ```
 
-The regular FastAPI server will be available on port `8000` with the MCP server mounted in `SSE` mode on `/sse`.
+The regular FastAPI server will be available on port `8000` with the MCP server mounted in `Streamable HTTP` mode on `/mcp`.
 
 That means you can interact with the tool directly via the REST API on `/add_numbers` (or use `/docs`).
-
-Unfortunately `Streamable HTTP` isn't supported yet ([as of June 2025](https://github.com/tadata-org/fastapi_mcp/issues/61)).

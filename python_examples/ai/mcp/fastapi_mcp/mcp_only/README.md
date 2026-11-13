@@ -13,4 +13,4 @@ INFO   Waiting for application startup.
 INFO   Application startup complete.
 ```
 
-The MCP server in `SSE` mode is available under: `http://127.0.0.1:8000/sse`
+The MCP server in `Streamable HTTP` mode is available under: `http://127.0.0.1:8000/mcp`
