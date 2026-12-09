@@ -9,7 +9,7 @@ If you want the Gradio UI as well, there is no need for any of this. See
 ## Run
 
 ```bash
-uv run fastapi dev python_examples/ai/mcp/gradio/mcp_only/server.py
+uv run uvicorn python_examples.ai.mcp.gradio.mcp_only.server:app
 ```
 
 The MCP server will be available in the `Streamable HTTP` transport mode:
