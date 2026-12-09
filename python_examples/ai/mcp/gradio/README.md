@@ -8,6 +8,7 @@ The following examples demonstrate creating an MCP server using [Gradio](https:/
 - [multiple_tools](multiple_tools)
 - [tool_naming](tool_naming)
 - [gradio_api](gradio_api)
+- [fastapi_mount](fastapi_mount)
 - [mcp_only](mcp_only)
 
 Note: these examples focus on the MCP server, rather than Gradio as a whole.

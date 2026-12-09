@@ -3,12 +3,8 @@
 This example serves the MCP server on its own, without the Gradio UI, by
 mounting `GradioMCPServer` into a FastAPI app.
 
-If you want the UI as well, there is no need for any of this. Pass
-`mcp_server=True` to `gr.mount_gradio_app` instead:
-
-```python
-app = gr.mount_gradio_app(app, demo, path="/", mcp_server=True)
-```
+If you want the Gradio UI as well, there is no need for any of this. See
+[fastapi_mount](../fastapi_mount) instead.
 
 ## Run
 
