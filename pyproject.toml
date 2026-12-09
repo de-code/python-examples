@@ -40,7 +40,13 @@ disable = """
 
 [tool.pytest.ini_options]
 filterwarnings = [
-    "error"
+    "error",
+    "ignore:The `__get_pydantic_core_schema__` method of the `BaseModel` class is deprecated:pydantic.warnings.PydanticDeprecatedSince211",
+    "ignore:unclosed <socket:ResourceWarning",
+    "ignore:unclosed event loop:ResourceWarning",
+    "ignore:Exception ignored while finalizing socket:pytest.PytestUnraisableExceptionWarning",
+    "ignore:Exception ignored while calling deallocator:pytest.PytestUnraisableExceptionWarning",
+    "ignore:'asyncio.iscoroutinefunction' is deprecated:DeprecationWarning",
 ]
 
 [tool.pytest-watcher]

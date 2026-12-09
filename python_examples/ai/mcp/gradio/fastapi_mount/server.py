@@ -1,6 +1,5 @@
 from fastapi import FastAPI
 import gradio as gr
-from gradio.mcp import GradioMCPServer
 
 
 def add_numbers(a: int, b: int) -> int:
@@ -18,7 +17,5 @@ demo = gr.Interface(
     outputs=[gr.Number(precision=0)],
 )
 
-mcp_server = GradioMCPServer(demo)
-
-app = FastAPI(lifespan=mcp_server.lifespan)
-app.mount("/mcp", app=mcp_server.handle_streamable_http)
+app = FastAPI()
+app = gr.mount_gradio_app(app, demo, path="/", mcp_server=True)
