@@ -1,7 +1,6 @@
 # FastAPI Mount
 
-This example mounts the Gradio app and its MCP server into an existing
-FastAPI app, by passing `mcp_server=True` to `gr.mount_gradio_app`.
+This example mounts the Gradio app and its MCP server into an existing FastAPI app, by passing `mcp_server=True` to `gr.mount_gradio_app`.
 
 ## Run
 
